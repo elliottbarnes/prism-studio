@@ -21,7 +21,7 @@ inference = [
   "safetensors>=0.5,<1",
   "invisible-watermark>=0.2,<1",
 ]
-ui = ["streamlit==1.66.1"]
+ui = ["streamlit==1.68.0"]
 
 [project.scripts]
 prism = "prism_studio.cli:main"
