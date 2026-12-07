@@ -15,13 +15,13 @@ dependencies = ["pillow>=13,<14"]
 [project.optional-dependencies]
 inference = [
   "torch>=2.6,<3",
-  "diffusers==0.40.0",
+  "diffusers==0.43.0",
   "transformers>=4.49,<6",
   "accelerate>=1.3,<2",
   "safetensors>=0.5,<1",
   "invisible-watermark>=0.2,<1",
 ]
-ui = ["streamlit==1.66.1"]
+ui = ["streamlit==1.68.0"]
 
 [project.scripts]
 prism = "prism_studio.cli:main"

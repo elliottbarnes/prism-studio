@@ -154,7 +154,7 @@ class DiffusersBackend:
             load_options["variant"] = "fp16"
         # Use the built-in class and a fixed model repository: no custom_pipeline or remote code.
         self._pipe = StableDiffusionXLPipeline.from_pretrained(MODEL_ID, **load_options)
-        self._pipe.enable_vae_tiling()
+        self._pipe.vae.enable_tiling()
         if policy["cpu_offload"]:
             self._pipe.enable_model_cpu_offload()
         else:
