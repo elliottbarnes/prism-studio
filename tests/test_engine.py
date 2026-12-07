@@ -122,6 +122,7 @@ class BackendTests(unittest.TestCase):
             add_watermarker=True,
             variant="fp16",
         )
+        pipeline.vae.enable_tiling.assert_called_once_with()
         pipeline.enable_model_cpu_offload.assert_called_once()
         pipeline.to.assert_not_called()
         self.assertEqual(torch.Generator.call_count, 2)
