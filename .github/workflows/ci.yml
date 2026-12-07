@@ -15,7 +15,7 @@ jobs:
         with:
           version: '0.12.17'
           python-version: ${{ matrix.python-version }}
-      - run: uv sync --frozen --extra ui
+      - run: uv sync --locked --extra ui
       - run: uv run --frozen --extra ui ruff check .
       - run: uv run --frozen --extra ui ruff format --check .
       - run: uv run --frozen --extra ui python -m unittest discover -s tests -v
